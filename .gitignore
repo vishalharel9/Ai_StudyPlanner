@@ -1,0 +1,12 @@
+# Private data aur keys, GitHub par kabhi nahi
+users_db.xlsx
+subjects_db.xlsx
+logs_db.xlsx
+*.xlsx
+.streamlit/secrets.toml
+.env
+
+__pycache__/
+*.pyc
+venv/
+.venv/
